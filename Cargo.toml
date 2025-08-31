@@ -1,0 +1,12 @@
+[package]
+name = "cp-dice-roller"
+version = "0.1.0"
+authors = ["Chris Riches"]
+edition = "2024"
+description = "Cancellation Pool dice roller"
+repository = "https://github.com/cjriches/cp-dice-roller"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+rand = "0.9"
